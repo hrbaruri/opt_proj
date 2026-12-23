@@ -1,0 +1,15 @@
+{
+  "dimension": 50,
+  "fixed_iterate_seed": 778,
+  "draws_for_single_mean": 300000,
+  "exact_weighted_identity_error_l2": 3.497651668199463e-16,
+  "relative_monte_carlo_mean_error": 0.005175729757431703,
+  "single_sample_trace_variance": 64.85999538359432,
+  "minibatch_size": 8,
+  "minibatch_count": 50000,
+  "minibatch_trace_variance": 8.104141686670092,
+  "minibatch_to_single_variance_ratio": 0.1249482310126706,
+  "theoretical_variance_ratio": 0.125,
+  "simplex_sum_error_after_md_step": 1.1102230246251565e-16,
+  "minimum_coordinate_after_md_step": 0.0001637560820144996
+}
