@@ -1,0 +1,198 @@
+{
+  "settings": {
+    "d=100, sparse (s=10)": {
+      "Proj-Nesterov (full Ax)": {
+        "early_gap_10passes": 0.00011258362831256807,
+        "final_gap": 8.326672684688674e-16,
+        "wall_time_ms": 17.72
+      },
+      "Entropic MD (full Ax)": {
+        "early_gap_10passes": 0.30261760125247095,
+        "final_gap": 0.011088515227431373,
+        "wall_time_ms": 10.94
+      },
+      "Rand-MD (m=1 col)": {
+        "early_gap_10passes": 0.004712556451275329,
+        "final_gap": 0.0003024519696289696,
+        "wall_time_ms": 1386.67
+      },
+      "Rand-MD (m=8 cols)": {
+        "early_gap_10passes": 0.058840497300339356,
+        "final_gap": 0.001703408762622094,
+        "wall_time_ms": 354.31
+      },
+      "FW 2/(k+2) (full Ax)": {
+        "early_gap_10passes": 0.11295932770412986,
+        "final_gap": 0.001140909649216093,
+        "wall_time_ms": 11.29
+      },
+      "FW exact-LS (full Ax)": {
+        "early_gap_10passes": 0.04906237709316108,
+        "final_gap": 0.0063043154094690745,
+        "wall_time_ms": 16.13
+      },
+      "FW exact-LS (1-col incr)": {
+        "early_gap_10passes": 0.0007707114512765512,
+        "final_gap": 6.961441055275408e-05,
+        "wall_time_ms": 693.74
+      }
+    },
+    "d=200, sparse (s=20)": {
+      "Proj-Nesterov (full Ax)": {
+        "early_gap_10passes": 7.264525754407947e-05,
+        "final_gap": 9.503897668849959e-12,
+        "wall_time_ms": 15.87
+      },
+      "Entropic MD (full Ax)": {
+        "early_gap_10passes": 0.23985013180974166,
+        "final_gap": 0.05872677905390197,
+        "wall_time_ms": 8.51
+      },
+      "Rand-MD (m=1 col)": {
+        "early_gap_10passes": 0.0030242152233991015,
+        "final_gap": 0.0006586676094522681,
+        "wall_time_ms": 1685.79
+      },
+      "Rand-MD (m=8 cols)": {
+        "early_gap_10passes": 0.02457407446209725,
+        "final_gap": 0.0026546042348355448,
+        "wall_time_ms": 307.25
+      },
+      "FW 2/(k+2) (full Ax)": {
+        "early_gap_10passes": 0.13150553253429087,
+        "final_gap": 0.006964708716501178,
+        "wall_time_ms": 9.15
+      },
+      "FW exact-LS (full Ax)": {
+        "early_gap_10passes": 0.043933583943404075,
+        "final_gap": 0.010005389574373802,
+        "wall_time_ms": 9.42
+      },
+      "FW exact-LS (1-col incr)": {
+        "early_gap_10passes": 0.00045878484763717253,
+        "final_gap": 7.445287144791646e-05,
+        "wall_time_ms": 858.93
+      }
+    },
+    "d=500, sparse (s=25)": {
+      "Proj-Nesterov (full Ax)": {
+        "early_gap_10passes": 6.708762079493669e-05,
+        "final_gap": 5.543976000499384e-09,
+        "wall_time_ms": 18.64
+      },
+      "Entropic MD (full Ax)": {
+        "early_gap_10passes": 0.2273673502694426,
+        "final_gap": 0.14841487641862025,
+        "wall_time_ms": 15.43
+      },
+      "Rand-MD (m=1 col)": {
+        "early_gap_10passes": 0.0016322463883102767,
+        "final_gap": 0.0003649970643940237,
+        "wall_time_ms": 3377.69
+      },
+      "Rand-MD (m=8 cols)": {
+        "early_gap_10passes": 0.011192974403460787,
+        "final_gap": 0.0019696870670590227,
+        "wall_time_ms": 731.28
+      },
+      "FW 2/(k+2) (full Ax)": {
+        "early_gap_10passes": 0.17952776412489924,
+        "final_gap": 0.025914681043963772,
+        "wall_time_ms": 16.53
+      },
+      "FW exact-LS (full Ax)": {
+        "early_gap_10passes": 0.04233096949591983,
+        "final_gap": 0.017389054376890367,
+        "wall_time_ms": 18.55
+      },
+      "FW exact-LS (1-col incr)": {
+        "early_gap_10passes": 0.0001580274299873008,
+        "final_gap": 4.917101189252926e-05,
+        "wall_time_ms": 2464.15
+      }
+    },
+    "d=200, dense (s=200)": {
+      "Proj-Nesterov (full Ax)": {
+        "early_gap_10passes": 3.00974424788103e-05,
+        "final_gap": 2.0361428383630642e-08,
+        "wall_time_ms": 14.2
+      },
+      "Entropic MD (full Ax)": {
+        "early_gap_10passes": 0.012897134019663511,
+        "final_gap": 0.007921764706458997,
+        "wall_time_ms": 9.27
+      },
+      "Rand-MD (m=1 col)": {
+        "early_gap_10passes": 0.0021778437754470803,
+        "final_gap": 0.00042313171747301176,
+        "wall_time_ms": 1854.24
+      },
+      "Rand-MD (m=8 cols)": {
+        "early_gap_10passes": 0.004450571599411094,
+        "final_gap": 0.0008952482571776554,
+        "wall_time_ms": 321.03
+      },
+      "FW 2/(k+2) (full Ax)": {
+        "early_gap_10passes": 0.3156000213029183,
+        "final_gap": 0.03240278551572576,
+        "wall_time_ms": 8.86
+      },
+      "FW exact-LS (full Ax)": {
+        "early_gap_10passes": 0.006797319224184757,
+        "final_gap": 0.002228443797932949,
+        "wall_time_ms": 10.75
+      },
+      "FW exact-LS (1-col incr)": {
+        "early_gap_10passes": 0.0001436955928894139,
+        "final_gap": 2.7507349934067366e-05,
+        "wall_time_ms": 1188.02
+      }
+    }
+  },
+  "dim_10passes": {
+    "dims": [
+      50,
+      100,
+      200,
+      500
+    ],
+    "gaps": {
+      "Proj-Nesterov (full Ax)": [
+        0.00010267170781963486,
+        0.00011258362831256807,
+        7.264525754407947e-05,
+        3.166331392898125e-05
+      ],
+      "Entropic MD (full Ax)": [
+        0.27474726118651294,
+        0.30261760125247095,
+        0.23985013180974166,
+        0.10840963510649726
+      ],
+      "Rand-MD (m=1 col)": [
+        0.00886484507794405,
+        0.004712556451275329,
+        0.0026505756208785036,
+        0.0010655586581699156
+      ],
+      "Rand-MD (m=8 cols)": [
+        0.10193422045555178,
+        0.04918142763981903,
+        0.024226221599436243,
+        0.009515778361000773
+      ],
+      "FW exact-LS (full Ax)": [
+        0.04673518253125497,
+        0.04906237709316108,
+        0.043933583943404075,
+        0.03387881176016663
+      ],
+      "FW exact-LS (1-col incr)": [
+        0.0012343021926932707,
+        0.0007386589995296289,
+        0.0003847375286469834,
+        0.00015980663618378466
+      ]
+    }
+  }
+}
